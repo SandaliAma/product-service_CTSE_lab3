@@ -1,0 +1,1 @@
+package com.sliit.product_service.model;
